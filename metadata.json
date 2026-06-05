@@ -1,0 +1,6 @@
+{
+  "name": "VitePress Blog Builder & DevOps Studio",
+  "description": "An interactive studio to scaffold an elegant VitePress blog for mafeiGitHub/blog, configure automated cloud deployment workflows, write posts, and simulate CI/CD pipeline runs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
